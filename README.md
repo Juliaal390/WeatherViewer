@@ -4,7 +4,7 @@ Aplicativo mobile de previsão do tempo, feito em Flutter + Dart, utilizando a A
 
 ## Informações
 
-Aluno (a): Julia Alves de Brito
+Aluno (a): Julia Alves de Brito </br>
 Curso: Sistemas de Informação (Sexto Período) - Disciplina de Programação III
 
 ## Instruções para execução
